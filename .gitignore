@@ -1,0 +1,22 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated reports
+reports/
+
+# Backup files
+*.save
+*.save.*
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
