@@ -1,6 +1,9 @@
 
 # Website Security Toolkit
 ![Website Security Toolkit](toolkit-menu.png)
+## Security Assessment Report
+
+![HTML Security Report](security-report.png)
 A Python-based website security assessment tool designed to evaluate HTTP security configurations, TLS protocols, SSL/TLS certificates, and common security weaknesses.
 
 ## Features
